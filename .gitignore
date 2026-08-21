@@ -1,0 +1,21 @@
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+.gradle/
+build/
+*.apk
+*.aab
+*.jks
+*.keystore
+.idea/
+*.iml
+
+# Windows client
+windows-client/tun2socks.exe
+windows-client/*.zip
+
+# OS noise
+.DS_Store
+Thumbs.db
